@@ -2,10 +2,10 @@
   "id": "stylish-action-hud-cpr",
   "title": "Stylish Action HUD CPR adapter",
   "description": "",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "compatibility": {
     "minimum": "13",
-    "verified": "14"
+    "verified": "13"
   },
   "authors": [
     {
@@ -32,8 +32,8 @@
         "id": "cyberpunk-red-core",
         "type": "system",
         "compatibility": {
-          "minimum": "0.92.4",
-          "verified": "0.93.0"
+          "minimum": "0.93.0",
+          "verified": "0.93.2"
         }
       }
     ]
