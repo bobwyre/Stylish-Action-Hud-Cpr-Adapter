@@ -1,0 +1,30 @@
+{
+  "id": "stylish-action-hud-cpr",
+  "title": "Stylish Action HUD CPR adapter",
+  "description": "",
+  "version": "0.0.1",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "bobwyre"
+    }
+  ],
+  "esmodules": [
+    "src/adapter.js"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "stylish-action-hud",
+        "type": "module",
+        "compatibility": {
+          "minimum": "2.5.2"
+        }
+      }
+    ]
+  },
+  "manifest": "module.json"
+}
