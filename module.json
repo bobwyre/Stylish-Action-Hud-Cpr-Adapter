@@ -12,6 +12,7 @@
       "name": "bobwyre"
     }
   ],
+  "url": "https://github.com/bobwyre/Stylish-Action-Hud-Cpr-Adapter",
   "esmodules": [
     "main.js"
   ],
@@ -34,5 +35,6 @@
       }
     ]
   },
-  "manifest": "module.json"
+  "manifest": "https://github.com/bobwyre/Stylish-Action-Hud-Cpr-Adapter/releases/download/1.0.0/module.json",
+  "download": "https://github.com/bobwyre/Stylish-Action-Hud-Cpr-Adapter/releases/download/1.0.0/module.zip"
 }
