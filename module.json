@@ -17,7 +17,7 @@
     "main.js"
   ],
   "relationships": {
-    "systems": [
+    "requires": [
       {
         "id": "stylish-action-hud",
         "type": "module",
@@ -25,6 +25,9 @@
           "minimum": "2.5.2"
         }
       },
+    ],
+    "systems": [
+
       {
         "id": "cyberpunk-red-core",
         "type": "system",
