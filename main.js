@@ -124,8 +124,7 @@ function createMySystemAdapter(BaseSystemAdapter) {
         img: w.img,
         description: `${w.system.damage} damage`,
         })),
-      },
-    };
+    },
   }
   _getMartialCombat(actor) {
     const melee = actor.items.filter((i) => (i.system?.weaponType === "heavyMelee" || i.system?.weaponType === "lightMelee" || i.system?.weaponType === "medMelee" || i.system?.weaponType === "vHeavyMelee") && i.system?.equipped === "equipped");
