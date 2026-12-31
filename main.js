@@ -119,12 +119,12 @@ function createMySystemAdapter(BaseSystemAdapter) {
       title: "Bows",
       hasTabs: false,
       items: bows.map((w) => ({
-        id: `${actor.items._id}`,
-        name: `${actor.items.name}`,
-        img: `${actor.items.img}`,
+        id: w._id,
+        name: w.name,
+        img: w.img,
         description: `${w.system.damage} damage`,
         })),
-    },
+    };
   }
 
   _getMartialCombat(actor) {
