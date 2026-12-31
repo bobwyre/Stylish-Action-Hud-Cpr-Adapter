@@ -119,13 +119,14 @@ function createMySystemAdapter(BaseSystemAdapter) {
       title: "Bows",
       hasTabs: false,
       items: bows.map((w) => ({
-        id: w._id,
-        name: w.name,
-        img: w.img,
+        id: `${actor.items._id}`,
+        name: `${actor.items.name}`,
+        img: `${actor.items.img}`,
         description: `${w.system.damage} damage`,
         })),
     },
   }
+
   _getMartialCombat(actor) {
     const melee = actor.items.filter((i) => (i.system?.weaponType === "heavyMelee" || i.system?.weaponType === "lightMelee" || i.system?.weaponType === "medMelee" || i.system?.weaponType === "vHeavyMelee") && i.system?.equipped === "equipped");
     const hand2Hand = actor.items.filter((i) => i.system.category === "fightingSkills");
